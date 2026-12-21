@@ -1,0 +1,33 @@
+{
+ "n": 3279,
+ "name": "Candle & Soap Making Quote Builder",
+ "function": "builds an honest candle & soap making quote from materials, bench time and margin",
+ "palette": "#fde68a",
+ "layout": "orbit",
+ "port": 32790,
+ "defaults": [
+  46.0,
+  1.0,
+  35.0,
+  30.0
+ ],
+ "result": [
+  105.3,
+  35.0,
+  81.0,
+  52.65
+ ],
+ "inputs": [
+  "Material cost",
+  "Bench hours",
+  "Hourly rate",
+  "Margin (%)"
+ ],
+ "outputs": [
+  "Quote total",
+  "Labour",
+  "Subtotal before margin",
+  "50% deposit"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><rect x=\"44\" y=\"48\" width=\"32\" height=\"56\" rx=\"5\" fill=\"#fde68a\"/><path d=\"M60 12 #fde68a70 26 70 36 60 44 #fde68a50 36 50 26 60 12Z\" fill=\"#fff3c4\"/></svg>"
+}
